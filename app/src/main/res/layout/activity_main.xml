@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFF8E7"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jenu-Gumpu"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#8B4513"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnTranslate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Translate to Kannada"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnHarvest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Harvest"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnStock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Collective Stock"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnProfit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Profit Calculator"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnGrades"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Honey Grades"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnAI"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AI Selling Tips"/>
+
+</LinearLayout>
